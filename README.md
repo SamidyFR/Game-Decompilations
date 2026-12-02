@@ -10,7 +10,7 @@ Thanks to everyone who helped, Listed [Here!](https://github.com/SamidyFR/Game-D
 - The list is a Work in Progress (WIP). Still a bunch missing. If you want to help by fixing spelling mistakes, duplicates or just add more game decomps, read the [Contributing Guide!](https://github.com/SamidyFR/Game-Decompilations/blob/main/CONTRIBUTING.md)
 - **TIP: Use Ctrl+F To search for a Game decomp! This is listed in alphabetical order but the list is LONG, Which is why we recommend Ctrl+F**
 
-Last Updated: November 27th, 2026
+Last Updated: December 2nd, 2026
 
 Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decompilations) it will help out a ton.
 
@@ -174,6 +174,7 @@ Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decom
 - [Dragon Warrior Monsters](https://github.com/NiyaDev/DWM)
 - [Dragon Warrior](https://github.com/nmikstas/dragon-warrior-disassembly)
 - [Drakan: The Ancients' Gates](https://github.com/cScarletter/Drakan-The-Ancient-Gates-Decompilation-)
+- [Driver: You Are the Wheelman](https://github.com/CipherForgex/Native-Windows-x64-port-DRIVER/tree/main/Driver%20Windows)
 - [Driver 2](https://github.com/OpenDriver2/REDRIVER2)
 - [Duck Game](https://github.com/TheFlyingFoool/DuckGameRebuilt)
 - [Duke Nukem 64](https://github.com/nblood/duke64-re)
