@@ -459,6 +459,7 @@ Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decom
 - [Prince of Persia](https://github.com/NagyD/SDLPoP)
 - [Princess Maker 4](https://github.com/Yanis002/pm4)
 - [Project Gotham Racing 4 (Recomp)](https://github.com/beatrixzy/PGR4-Recomp)
+- [Project I.G.I.: I'm Going In (project-igi-reversed)](https://github.com/heaven-hm/project-igi-reversed)
 - [Quest 64](https://github.com/rainchus/quest64-decomp)
 - [Rabbids Go Home](https://github.com/rghdecomp/rgh)
 - [Race Driver: GRID](https://github.com/PipeKnight/drig-race-driver)
