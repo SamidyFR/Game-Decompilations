@@ -10,7 +10,7 @@ Thanks to everyone who helped, Listed [Here!](https://github.com/SamidyFR/Game-D
 - The list is a Work in Progress (WIP). Still a bunch missing. If you want to help by fixing spelling mistakes, duplicates or just add more game decomps, read the [Contributing Guide!](https://github.com/SamidyFR/Game-Decompilations/blob/main/CONTRIBUTING.md)
 - **TIP: Use Ctrl+F To search for a Game decomp! This is listed in alphabetical order but the list is LONG, Which is why we recommend Ctrl+F**
 
-Last Updated: December 2nd, 2026
+Last Updated: December 19th, 2026
 
 Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decompilations) it will help out a ton.
 
@@ -174,8 +174,8 @@ Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decom
 - [Dragon Warrior Monsters](https://github.com/NiyaDev/DWM)
 - [Dragon Warrior](https://github.com/nmikstas/dragon-warrior-disassembly)
 - [Drakan: The Ancients' Gates](https://github.com/cScarletter/Drakan-The-Ancient-Gates-Decompilation-)
-- [Driver: You Are the Wheelman](https://github.com/CipherForgex/Native-Windows-x64-port-DRIVER/tree/main/Driver%20Windows)
 - [Driver 2](https://github.com/OpenDriver2/REDRIVER2)
+- [Driver: You Are the Wheelman](https://github.com/CipherForgex/Native-Windows-x64-port-DRIVER/tree/main/Driver%20Windows)
 - [Duck Game](https://github.com/TheFlyingFoool/DuckGameRebuilt)
 - [Duke Nukem 64](https://github.com/nblood/duke64-re)
 - [Duke Nukem II](https://github.com/lethal-guitar/Duke2Reconstructed)
@@ -242,6 +242,7 @@ Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decom
 - [Grand Theft Auto 2](https://github.com/CriminalRETeam/gta2_re)
 - [Grand Theft Auto Advanced](https://github.com/AnriTool/AdvanceLiberty-Enhanced)
 - [Grand Theft Auto III / Grand Theft Auto: Vice City](https://github.com/Cai1Hsu/re3) | [Download Compiled Version](https://archive.org/details/gta-3-gta-vc-re_20210222_0707_20211010_0949/GTAModding%20REVC%26RE3%20backup/Archive%20org%20backup/1.jpg)
+- [Grand Theft Auto IV](https://github.com/gemini25873-dot/gta4-reversed)
 - [Grand Theft Auto: Chinatown Wars](https://github.com/official-kryo-to/ctw-native/tree/main/port) | [PC Port](https://github.com/official-kryo-to/ctw-native)
 - [Grand Theft Auto: San Andreas](https://github.com/gta-reversed/gta-reversed)
 - [Granny](https://github.com/scd5dev/GrannyDecompilation)
@@ -725,7 +726,10 @@ Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decom
 - [⚠️ Dead or Alive Extreme 2](https://github.com/Revan67/DOAX2-Recomp)
 - [⚠️ Diablo II: Lord of Destruction (1.14d reimplementation)](https://github.com/psi29a/d2decomped)
 - [⚠️ Gearhead Garage (native macOS recompilation)](https://github.com/007hacky007/gearhead-garage-macos-arm64)
+- [⚠️ Grand Theft Auto 2 (reG2, native port)](https://github.com/reG2-project/reG2)
 - [⚠️ Lord of the Rings; The Third Age](https://github.com/Revan67/ThirdAge-Recomp)
 - [⚠️ Power Strike (Disassembly + reskin toolkit)](https://github.com/noema-lands/power-strike-teardown)
 - [⚠️ Rumble Roses XX](https://github.com/Revan67/RumbleRosesXX-Recomp)
 - [⚠️ Star Fox Adventures (Retail)](https://github.com/zcanann/SFA-Decomp)
+- [⚠️ Su-25 Stormovik (DOS, C17 reimplementation)](https://github.com/paran01d/sturmovik)
+- [⚠️ Worms 2 (OpenCan, Rust port/reimplementation)](https://github.com/krazyjakee/OpenCan)
