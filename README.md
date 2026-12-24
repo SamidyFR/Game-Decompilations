@@ -472,6 +472,7 @@ Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decom
 - [Resident Evil - Code: Veronica X](https://github.com/fmil95/recvx-decomp)
 - [Resident Evil - Code: Veronica](https://github.com/fmil95/recv-dc-decomp)
 - [Resident Evil 2](https://github.com/OpenBiohazard2/OpenBiohazard2)
+- [Resident Evil 2 (N64)](https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp)
 - [Resident Evil 4](https://github.com/adonis-singh/re4)
 - [Resident Evil: Dead Aim](https://github.com/cakehonolulu/Bullseye)
 - [Rhythm Heaven Fever](https://github.com/conhlee/rhf)
