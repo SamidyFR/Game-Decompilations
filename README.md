@@ -702,6 +702,7 @@ Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decom
 - [WCW/nWo Thunder](https://github.com/martinbean/thunder)
 - [Wii Menu](https://github.com/koopthekoopa/wii-ipl)
 - [Wii Sports](https://github.com/doldecomp/ogws)
+- [Wii Sports (100% matching, AI-assisted)](https://github.com/EliteDro2003/wii-sports-decompilation)
 - [Wild 9](https://github.com/plinkr/Wild9-Decompilation)
 - [Wipeout](https://github.com/phoboslab/wipeout-rewrite)
 - [Wonder Project J2: Josette of the Corlo Forest](https://github.com/LLONSIT-glitch/wonder)
