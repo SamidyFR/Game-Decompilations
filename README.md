@@ -728,6 +728,7 @@ Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decom
 - [⚠️ Gearhead Garage (native macOS recompilation)](https://github.com/007hacky007/gearhead-garage-macos-arm64)
 - [⚠️ Grand Theft Auto 2 (reG2, native port)](https://github.com/reG2-project/reG2)
 - [⚠️ Lord of the Rings; The Third Age](https://github.com/Revan67/ThirdAge-Recomp)
+- [⚠️ Medal of Honor: Rising Sun](https://github.com/lifewillbeokay/moh-rising-sun)
 - [⚠️ Power Strike (Disassembly + reskin toolkit)](https://github.com/noema-lands/power-strike-teardown)
 - [⚠️ Rumble Roses XX](https://github.com/Revan67/RumbleRosesXX-Recomp)
 - [⚠️ Star Fox Adventures (Retail)](https://github.com/zcanann/SFA-Decomp)
