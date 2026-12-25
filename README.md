@@ -252,6 +252,7 @@ Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decom
 - [Guitar Hero: Warriors of Rock](https://github.com/kernaltrap8/WoR-Plus)
 - [Gunmetal](https://github.com/dingusdev/gunmetal-decomp)
 - [Hagi (GameCube & Wii emulator from Super Mario 3D All-Stars)](https://github.com/GRAnimated/Hagi)
+- [Halo 2](https://github.com/kirklandsig/halo2-decompiled)
 - [Halo 3 Delta](https://github.com/twist84/halo3_cache_release_recomp/)
 - [Halo Reach](https://github.com/ChimpsAtSea/Reach)
 - [Halo: Combat Evolved](https://github.com/halo-re/halo)
