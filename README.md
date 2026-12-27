@@ -93,6 +93,7 @@ Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decom
 - [Chernobyl Neighbor. Clown Gang](https://github.com/smolkrieger/nuclear-neighbor)
 - [Chibi-Robo!](https://github.com/eavpsp/cbr_decomp)
 - [Chiki's Chase](https://github.com/gays-studio/ChikisChaseAPK)
+- [Chronicles of the Early Tang (J2ME, Godot port)](https://github.com/xianliflc/java_port_games)
 - [Chrono Cross](https://github.com/jdperos/chrono-cross-decomp)
 - [Chulip](https://github.com/aaaaaaaaaaway/chulip-decomp)
 - [Colin McRae Rally 2.0](https://github.com/CMR2Decomp/CMR2Decomp)
