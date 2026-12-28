@@ -391,6 +391,7 @@ Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decom
 - [Need for Speed: Most Wanted](https://github.com/dbalatoni13/nfsmw)
 - [Need for Speed: Underground](https://github.com/dbalatoni13/nfsug)
 - [Neon Genesis Evangelion 64](https://github.com/farisawan-2000/evangelion) | [PC Port](https://github.com/evaa-01/adam)
+- [Netherworld Chronicle (J2ME, Godot port)](https://github.com/xianliflc/java_port_games)
 - [New Play Control! Pikmin 2](https://github.com/projectPiki/pik2wii)
 - [New Play Control! Pikmin](https://github.com/projectPiki/pik1wii)
 - [New Super Mario Bros. U](https://github.com/aboood40091/red-pro2)
