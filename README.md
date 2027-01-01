@@ -307,6 +307,7 @@ Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decom
 - [Lego Creator Knights Kingdom](https://github.com/DavidGrice/knightskingdom)
 - [Lego Island](https://github.com/isledecomp/isle) | [Isle Portable (Used to port Lego Island to Other Platforms)](https://github.com/isledecomp/isle-portable)
 - [Lego Racers](https://github.com/marijnvdwerf/lego-racers)
+- [LEGO Racers 2](https://github.com/racersdecomp/racers2)
 - [Lego Star Wars III: The Clone Wars](https://decomp.dev/ThePlayerRolo/LegoCloneWarsWii)
 - [Lego Star Wars: The Complete Saga](https://github.com/opensagadev/saga)
 - [Lemmings Paintball](https://github.com/vonhoff/lemball-decomp)
