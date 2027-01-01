@@ -349,6 +349,7 @@ Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decom
 - [Mario Tennis](https://github.com/dellm-79/mariotennisn64)
 - [Mario VS Donkey Kong](https://github.com/camthesaxman/mariovsdk)
 - [Marvel vs. Capcom 2](https://github.com/g-guthrie/mvc2-ps2-decomp)
+- [Medal of Honor: Rising Sun](https://github.com/lifewillbeokay/moh-rising-sun)
 - [MediEvil](https://github.com/medievildecompilation/medievil-decomp)
 - [Mega Man 3](https://github.com/Raidenthequick/megaman3-disassembly)
 - [Mega Man 4](https://github.com/Raidenthequick/megaman4-disassembly)
