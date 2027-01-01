@@ -88,6 +88,7 @@ Like what you see? [⭐ The Github Repo!](https://github.com/SamidyFR/Game-Decom
 - [Castlevania: Symphony of the Night (NocturneRecomp)](https://github.com/birabittoh/NocturneRecomp)
 - [Castlevania: Symphony of the Night](https://github.com/xeeynamo/sotn-decomp)
 - [Cave Story](https://github.com/gameblabla/CSE2)
+- [Centurion: Defender of Rome](https://github.com/Lobisomen/centurion-decomp)
 - [Chameleon Twist 2](https://github.com/chameleontwistret/chameleontwist2v1.0-jp)
 - [Chameleon Twist](https://github.com/chameleontwistret/chameleontwistv1.0-jp)
 - [Chernobyl Neighbor. Clown Gang](https://github.com/smolkrieger/nuclear-neighbor)
