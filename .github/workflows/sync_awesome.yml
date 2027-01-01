@@ -58,6 +58,9 @@ jobs:
                       print(f"Error fetching {url}: {e}")
               return None
 
+          def strip_leading_emojis(name):
+              return re.sub(r'^(?:(?:[#*0-9]\ufe0f?\u20e3|[\U0001F000-\U0001FAFF\U000E0020-\U000E007F\u2300-\u23FF\u2600-\u27BF\u2B00-\u2BFF\u00A9\u00AE\u203C\u2049\u2122\u2139\uFE0E\uFE0F\u200D])\s*)+', '', name.lstrip())
+
           def extract_link_info(line):
               match = re.search(r'\[([^\]]+)\]\(([^)]+)\)', line)
               if match:
@@ -83,12 +86,18 @@ jobs:
           existing_names = set()
           existing_urls = set()
           local_lines = []
+          local_changed = False
 
           raw_lines = [line.strip() for line in list_part.split('\n') if line.strip()]
           for line in raw_lines:
               if line.startswith('- ') or line.startswith('* '):
                   name, url = extract_link_info(line)
                   if name and url:
+                      cleaned_line = re.sub(r'\[([^\]]+)\](\([^)]+\))', lambda m: f'[{strip_leading_emojis(m.group(1))}]{m.group(2)}', line, count=1)
+                      local_changed = local_changed or cleaned_line != line
+                      line = cleaned_line
+                      name = strip_leading_emojis(name)
+
                       existing_names.add(normalize_name(name))
                       existing_urls.add(url)
                   local_lines.append(line)
@@ -104,6 +113,7 @@ jobs:
               if line.startswith('- ') or line.startswith('* '):
                   name, url = extract_link_info(line)
                   if name and url:
+                      name = strip_leading_emojis(name)
                       norm_name = normalize_name(name)
                       if norm_name not in existing_names and url not in existing_urls:
                           print(f"Adding new game: {name}")
@@ -111,7 +121,7 @@ jobs:
                           existing_names.add(norm_name)
                           existing_urls.add(url)
 
-          if new_lines:
+          if new_lines or local_changed:
               new_date = get_ordinal_date()
               header = re.sub(r'Last Updated:.*', f'Last Updated: {new_date}', header)
 
